@@ -1,0 +1,14 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+echo "🔍 Running pre-commit checks..."
+
+# Run expo lint
+echo "📝 Running ESLint..."
+yarn run lint
+
+# Run TypeScript type checking
+echo "🔍 Running TypeScript type checking..."
+yarn run type-check
+
+echo "✅ Pre-commit checks passed!"
